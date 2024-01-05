@@ -25,4 +25,4 @@ I am Scriptonotics, the creator of this repository. I am here to tell you more a
 * About the Issues:
 - You can go check it out and see what isseus this thing has, you can also comment about any other mistakes I may I have made in this, and I would happily fix them for a better experience.
 
-* "Thank you for reading this great WIKI have a great time learning JavaScript..." -Scriptonotics
+"Thank you for reading this great WIKI have a great time learning JavaScript..." -Scriptonotics
