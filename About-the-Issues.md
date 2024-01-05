@@ -1,0 +1,2 @@
+* About the Issues:
+- You can go check it out and see what isseus this thing has, you can also comment about any other mistakes I may I have made in this, and I would happily fix them for a better experience.
