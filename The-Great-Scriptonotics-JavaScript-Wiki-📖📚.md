@@ -1,6 +1,9 @@
 Welcome to the Codecademy-JavaScript-Beginners-Level wiki!
 I am Scriptonotics, the creator of this repository. I am here to tell you more about my repository. So make sure to read this Wiki it is an importnant part of this repository.
 
+![image](https://github.com/Scriptonotics/Codecademy-JavaScript-Beginners-Level/assets/148169522/65f47e29-e7ef-4270-a33d-cb1760017ca3)
+
+
 * What is this about?
 - These are notes are took from my JavaScript lesson and I am sharing them with you and making your life eaiser while learning JavaScript at Cocademy.
 
